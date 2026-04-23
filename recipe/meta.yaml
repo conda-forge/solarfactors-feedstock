@@ -1,5 +1,5 @@
 {% set name = "solarfactors" %}
-{% set version = "1.6.0" %}
+{% set version = "1.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/pvlib/solarfactors/archive/v{{ version }}.tar.gz
-  sha256: 44191ccf45120a8a7457a42e11a0be4503e137c903ab1bb37b56d7d815d3b9be
+  sha256: e0243c5011c2bd3fe9ec3eb77d3da696b249e033ae1faf89d0cc1b9fb480bb0e
 
 build:
   noarch: python
@@ -36,13 +36,13 @@ test:
     - pvfactors
   commands:
     - pip check
-    - pytest 
-  source_files:    
+    - pytest
+  source_files:
     - .
   requires:
     - python {{ python_min }}
     - pip
-    - pytest >=3.2.1 
+    - pytest >=3.2.1
     - mock >=1.10.0
     - pytest-mock
 
